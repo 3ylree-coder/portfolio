@@ -13,7 +13,7 @@ export const site = {
   headlineEn: "Close the gap, gain ground.",
   intro:
     "팀의 가설과 사람들의 실제 행동, 화면과 손, 기업과 동네처럼 서로 닿지 않던 것 사이를 직접 묻고 만들어 보며 좁힙니다. 좁히면 그만큼 제품이 닿는 사람과 자리가 넓어집니다.",
-  currently: "B.S. Industrial Design, KAIST (2027.02 졸업 예정)",
+  currently: "B.S. Industrial Design, KAIST (2027.08 졸업 예정)",
   focus: "Product Design · AI Experience · UX Research",
 };
 
